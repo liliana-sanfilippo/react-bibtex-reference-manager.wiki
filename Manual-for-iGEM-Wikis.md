@@ -1,3 +1,10 @@
+# Table of contents
+- [Getting started and using the manager](#einleitung)
+- [Kapitel 1](#kapitel-1)
+- [Kapitel 2](#kapitel-2)
+- [Fazit](#fazit)
+
+
 # Getting started and using the manager
 ## Install the package 
 
