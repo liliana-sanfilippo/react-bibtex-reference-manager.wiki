@@ -1,3 +1,16 @@
+## Install the package 
+
+Depending on your package manager, run one of the following command in your wiki project folder: 
+
+```bash
+yarn add @liliana-sanfilippo/react-bibtex-reference-manager
+```
+
+```bash
+npm install @liliana-sanfilippo/react-bibtex-reference-manager
+```
+
+
 ## Getting your BibTeX ready
 
 If you do not know what the BibTeX format is I recommend reading the [Wikipedia page](https://en.wikipedia.org/wiki/BibTeX) now. 
@@ -90,4 +103,20 @@ pages = {120639},
 }
 `
 ```
+
+Please note that there are **no** commas separating the BibteX references. 
+
+
+## Using it on a page
+
+Assuming we have a page file of the following structure: 
+
+```typescript 
+export default function Page() {
+  return (
+     SOME HTML OR JSX CODE
+  );
+};
+```
+
 
