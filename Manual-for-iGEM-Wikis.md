@@ -1,8 +1,7 @@
 # Table of contents
-- [Getting started and using the manager](#einleitung)
-- [Kapitel 1](#kapitel-1)
-- [Kapitel 2](#kapitel-2)
-- [Fazit](#fazit)
+- [Getting started and using the manager](#getting-started-and-using-the-manager)
+- [Features](#features)
+- [Troubleshooting](#troubleshooting)
 
 
 # Getting started and using the manager
