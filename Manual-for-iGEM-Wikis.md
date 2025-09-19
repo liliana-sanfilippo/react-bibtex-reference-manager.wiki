@@ -1,8 +1,8 @@
 # Further links
 
-[Troubleshooting](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Troubleshooting)
-[Questions and answers](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Questions-and-answers) 
-[Features](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Features)
+- [Troubleshooting](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Troubleshooting)
+- [Questions and answers](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Questions-and-answers) 
+- [Features](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Features)
 
 # Getting started and using the manager
 ## Install the package 
