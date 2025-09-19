@@ -2,7 +2,7 @@
 
 [Troubleshooting](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Troubleshooting)
 [Questions and answers](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Questions-and-answers) 
-
+[Features](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Features)
 
 # Getting started and using the manager
 ## Install the package 
@@ -285,37 +285,4 @@ const [data, setData] = useState<string[] | string>([]);
 
 Done. It should work now. If now, please contact me. 
 Well check if the provided BibTex has errors and then contact me if that is not the case
-
-# Features
-
-## Supported Entry types 
-
-See visually what BibTeX types are supported: [https://liliana-sanfilippo.github.io/react-bibtex-reference-generator/](https://liliana-sanfilippo.github.io/react-bibtex-reference-generator/) 
-
-Here is a list of what types you can currently use: 
-| Entry Type      | 
-|-----------------|
-| article         |
-| book            |
-| booklet         |
-| inbook          |
-| incollection    |
-| inproceedings   |
-| proceedings     |
-| manual          |
-| mastersthesis   |
-| phdthesis       |
-| misc            |
-| techreport      |
-| unpublished     |
-| dataset         |
-| online          |
-| software        |
-| genai           |
-| transcript      |
-| video           |
-| audio           |
-| patent          |
-
- Most of them result in different ways the references are structures (see visual demo). 
 
