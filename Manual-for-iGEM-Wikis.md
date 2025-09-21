@@ -5,7 +5,7 @@
 - [Features](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Features)
 
 # Background
-See README for the motivation. Also see [last years reference...problem](https://2024.igem.wiki/bielefeld-cebitec/description?scrollTo=references). So here we are. 
+See [README](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/blob/main/README.md) for the motivation. Also see [last years reference...problem](https://2024.igem.wiki/bielefeld-cebitec/description?scrollTo=references). So here we are. 
 
 # Getting started and using the manager
 ## Install the package 
