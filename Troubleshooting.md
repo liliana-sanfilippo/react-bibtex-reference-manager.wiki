@@ -11,6 +11,10 @@ If your reference does not have a "year" field for example this happens:
 
 <img width="902" height="142" alt="image" src="https://github.com/user-attachments/assets/2b0508d3-6894-444c-a56c-bcdc5af0b3dc" />
 
+More on [how to add the missing data](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Questions-and-answers#how-do-i-add-the-access-date-or-other-missing-info). 
+More on [Which field corresponds to which part of the reference](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Features#what-bibtex-fields-correspond-to-which-part-of-a-citation). 
+
+
 ## A weird and ugly popup containing some kind of BibTeX code
 
 <img width="964" height="1016" alt="image" src="https://github.com/user-attachments/assets/18c70963-9c52-4a65-8f21-b451eedce91f" />
