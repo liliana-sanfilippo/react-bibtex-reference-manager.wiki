@@ -3,7 +3,7 @@
 Now the fun part. 
 Also, I am collecting [questions and answers btw.](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Questions-and-answers) 
 
-## Remember the "visual error feedback"? 
+## Big fat red "NO [Something]" - Remember the "visual error feedback"? 
 
 Currently, the only citation style available is AMA and that needs specific information for each type of entry. 
 
