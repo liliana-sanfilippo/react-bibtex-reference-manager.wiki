@@ -25,5 +25,5 @@ Just add `note = {...},` (do not forget the comma, you are adding to a list):
 }
 ```
 
-For other missing data, I will publish a list [here](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Features#what-bibtex-fields-correspond-to-which-part-of-a-citation). 
+For other missing data, I will publish a list of corresponding fields [here](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Features#what-bibtex-fields-correspond-to-which-part-of-a-citation). 
 
