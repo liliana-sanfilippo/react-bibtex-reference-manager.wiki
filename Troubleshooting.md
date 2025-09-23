@@ -26,3 +26,12 @@ Your BibTeX is not proper. Maybe missing braces or the key?
 <img width="476" height="38" alt="image" src="https://github.com/user-attachments/assets/42fe0069-661c-4a9a-8857-ab3385056376" />
 
 Just ignore it. It is there to alert you that the page field **could** be wrong because it contains letters. But online journals sometimes have "page numbers" with letters. 
+
+
+## No Citations available 
+
+Assuming you do have references, please check: 
+
+* Are the Citation Links and the ManagedReferences Component both in the same CitationProvider?
+* Is there a typo in the reference id? E.g. did you write `referenceID="my source"`even though in the BibteX the key is `my_source`? 
+* Check the console for errors or warnings 
