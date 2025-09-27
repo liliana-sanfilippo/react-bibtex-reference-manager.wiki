@@ -9,5 +9,4 @@ The maintenance mode allows a user to switch into a mode where extra feedback is
 
 
 
-
-<img width="912" height="398" alt="image" src="https://github.com/user-attachments/assets/94c5ffa4-ff47-4bf7-8e94-2ce11ac5ac76" />
+<img width="750" height="347" alt="image" src="https://github.com/user-attachments/assets/59e48462-94b7-4506-af89-9a383cbefc31" />
