@@ -235,6 +235,10 @@ Then you insert it in the text at the position you want to cite as follows:
 ```html
 Here a link is set to a specific id<CitationlLink referenceID="hjhhbhjb"/>.
 ```
+Or if you want to cite multiple references: 
+```html
+Here a link is set to a specific id<CitationlLink referenceID={["hjhhbhjb", "other_reference"]}/>.
+```
 
 Now we have something like: 
 ```typescript 
