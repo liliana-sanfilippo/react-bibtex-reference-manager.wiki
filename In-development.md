@@ -10,9 +10,11 @@ The maintenance mode allows a user to switch into a mode where extra feedback is
 
 The following Errors need to be caught at the end for maintenance mode: 
 
-* TypeError
 * BibTexParseError
 * NoEntriesFoundInBibtexString
+
+The following errors are tested for but cannot occur during usage:
+* TypeError
 * ReferenceError
 
 
