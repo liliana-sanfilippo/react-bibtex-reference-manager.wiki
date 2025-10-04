@@ -33,21 +33,21 @@ Here is a list of what types you can currently use:
  Most of them result in different ways the references are structures (see visual demo). 
 
 
-# Reference styles
+## Reference styles
 
 Currently just AMA, sorry
 
-# In-text citation styles
+## In-text citation styles
 
 Currently just superscript numbers
 
 Please open issues to request features or contact me. 
 
-# What bibtex fields correspond to which part of a citation
+## What bibtex fields correspond to which part of a citation
 
 Currently working on the list
 
-# Maintenance mode
+## Maintenance mode
 
 The maintenance mode allows a user to switch into a mode where extra feedback is displayed above the reference list. This is useful for local runs and allows a fast check to see if everything is in order. 
 
@@ -83,4 +83,20 @@ There are **3 possible feedbacks**:
 
 <img width="911" height="180" alt="image" src="https://github.com/user-attachments/assets/5684ef52-471a-449f-b112-08a22be3d13c" />
 
+
+## Citation Link
+
+The link takes one ID as a string or multiple IDs as a list of strings.
+
+```typescript
+<CitationLink referenceID="the_id" />
+```
+
+```typescript
+<CitationLink referenceID={"the_id"} />
+```
+
+```typescript
+<CitationLink referenceID={["the_id", "other_id"]} />
+```
 
