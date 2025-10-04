@@ -36,6 +36,8 @@ Assuming you do have references, please check:
 * Is there a typo in the reference id? E.g. did you write `referenceID="my source"`even though in the BibteX the key is `my_source`? 
 * Check the console for errors or warnings 
 
-Or directly activate the [maintenance mode](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Features#maintenance-mode):
+Or directly activate the [maintenance mode](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Features#maintenance-mode). 
+
+If the bibtex results in a parse error, try the [BibTeX Tidier](https://liliana-sanfilippo.github.io/bibtex-tidy/index.html).
 
 
