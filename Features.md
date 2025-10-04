@@ -46,3 +46,5 @@ Please open issues to request features or contact me.
 # What bibtex fields correspond to which part of a citation
 
 Currently working on the list
+
+# Maintenance mode
