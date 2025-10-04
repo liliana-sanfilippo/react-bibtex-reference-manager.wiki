@@ -86,7 +86,7 @@ There are **3 possible feedbacks**:
 
 ## Citation Link
 
-The link takes one ID as a string or multiple IDs as a list of strings.
+The link takes one ID as a string or multiple IDs as a list of strings. Citations will be separated by commata. 
 
 ```typescript
 <CitationLink referenceID="the_id" />
