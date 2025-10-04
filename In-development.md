@@ -15,3 +15,9 @@ The following Errors need to be caught at the end for maintenance mode:
 * NoEntriesFoundInBibtexString
 * ReferenceError
 
+
+<img width="911" height="180" alt="image" src="https://github.com/user-attachments/assets/839d4561-44f0-4fb3-80ab-a0b0f3c29859" />
+
+<img width="911" height="180" alt="image" src="https://github.com/user-attachments/assets/5684ef52-471a-449f-b112-08a22be3d13c" />
+
+
