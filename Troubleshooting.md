@@ -35,3 +35,7 @@ Assuming you do have references, please check:
 * Are the Citation Links and the ManagedReferences Component both in the same CitationProvider?
 * Is there a typo in the reference id? E.g. did you write `referenceID="my source"`even though in the BibteX the key is `my_source`? 
 * Check the console for errors or warnings 
+
+Or directly activate the [maintenance mode](https://github.com/liliana-sanfilippo/react-bibtex-reference-manager/wiki/Features#maintenance-mode):
+
+
